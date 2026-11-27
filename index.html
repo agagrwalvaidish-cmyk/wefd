@@ -1,254 +1,104 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food & Nutrition Blog</title>
+    <title>My Cartoon Character Card</title>
 
+    <!-- Internal CSS -->
     <style>
-        * {
-            box-sizing: border-box;
-        }
 
         body {
-            margin: 0;
+            background-color: #dff6ff;
             font-family: Arial, sans-serif;
-            background-color: #f5f8ef;
-            color: #333;
-            line-height: 1.6;
-        }
-
-        header {
-            background-color: #245c35;
-            color: white;
             text-align: center;
-            padding: 30px;
+            padding: 40px;
         }
 
-        header h1 {
-            margin: 0;
-            font-size: 36px;
+        .card {
+            background-color: white;
+            width: 320px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #999;
+            border: 3px solid #3498db;
         }
 
-        nav {
-            background-color: #173e26;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
+        h1 {
+            color: #2874a6;
+            font-size: 28px;
             font-weight: bold;
         }
 
-        nav a:hover {
-            color: #f4d35e;
-        }
-
-        main {
-            max-width: 1000px;
-            margin: 25px auto;
-            padding: 20px;
-        }
-
-        section, article, aside {
-            background-color: white;
-            padding: 22px;
-            margin-bottom: 22px;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px #ddd;
-        }
-
         h2 {
-            color: #287a42;
+            color: #e67e22;
         }
 
-        figure {
-            margin: 20px 0;
-            text-align: center;
+        .description {
+            color: #444;
+            font-size: 16px;
+            font-weight: bold;
         }
 
-        figure img {
-            width: 100%;
-            max-width: 600px;
-            border-radius: 12px;
-        }
-
-        figcaption {
-            color: #666;
-            font-style: italic;
-            margin-top: 8px;
-        }
-
-        aside {
-            background-color: #fff4d6;
-            border-left: 5px solid #e5a000;
-        }
-
-        iframe {
-            width: 100%;
-            height: 350px;
-            border: none;
+        .details {
+            background-color: #fff3cd;
+            padding: 12px;
             border-radius: 10px;
+            color: #555;
         }
 
-        a {
-            color: #287a42;
+        .emoji {
+            font-size: 75px;
         }
 
-        footer {
-            background-color: #173e26;
+        button {
+            background-color: #3498db;
             color: white;
-            text-align: center;
-            padding: 20px;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
         }
 
-        footer p {
-            margin: 5px;
-        }
     </style>
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <header>
-        <h1>🥗 Food & Nutrition Blog</h1>
-        <p>Eat Healthy | Stay Fit | Live Better</p>
-    </header>
+    <div class="card">
 
-    <!-- NAVIGATION -->
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#nutrition">Nutrition</a>
-        <a href="#healthy-food">Healthy Foods</a>
-        <a href="#tips">Tips</a>
-        <a href="#video">Video</a>
-    </nav>
+        <h1>My Cartoon Character</h1>
 
-    <!-- MAIN CONTENT -->
-    <main>
+        <div class="emoji">🐼</div>
 
-        <section id="home">
-            <h2>Welcome to My Food Blog!</h2>
+        <h2>Pandy the Panda</h2>
 
-            <p>
-                Welcome to my Food and Nutrition Blog.
-                Here you can learn about healthy eating,
-                nutritious foods and good eating habits.
-                A balanced diet helps us stay active,
-                healthy and energetic.
-            </p>
+        <p class="description">
+            Meet Pandy, the cutest panda in the forest!
+        </p>
 
-            <figure>
-                <img
-                    src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900"
-                    alt="Healthy balanced food">
-                <figcaption>
-                    A colourful and balanced healthy meal.
-                </figcaption>
-            </figure>
-        </section>
+        <!-- Inline CSS -->
+        <p style="color: purple; font-weight: bold;">
+            Pandy loves eating bamboo and making new friends!
+        </p>
 
-        <!-- ARTICLE 1 -->
-        <article id="nutrition">
-            <h2>🍎 Importance of Nutrition</h2>
+        <div class="details">
+            <p><b>Age:</b> 5 Years</p>
+            <p><b>Favourite Food:</b> Bamboo</p>
+            <p><b>Superpower:</b> Making Everyone Happy</p>
+            <p><b>Hobby:</b> Playing and Sleeping</p>
+        </div>
 
-            <p>
-                Nutrition is important for the growth and
-                development of our body. Our body needs
-                carbohydrates, proteins, fats, vitamins,
-                minerals and water.
-            </p>
+        <br>
 
-            <p>
-                Eating a variety of foods helps provide
-                essential nutrients and supports good health.
-            </p>
-        </article>
+        <button onclick="alert('Pandy says Hello! 🐼')">
+            Say Hello!
+        </button>
 
-        <!-- ARTICLE 2 -->
-        <article id="healthy-food">
-            <h2>🥦 Top Healthy Foods</h2>
-
-            <ul>
-                <li>Fruits like apples, bananas and oranges.</li>
-                <li>Vegetables like spinach, carrots and broccoli.</li>
-                <li>Milk, curd and other dairy products.</li>
-                <li>Nuts like almonds and walnuts.</li>
-                <li>Whole grains like oats and brown rice.</li>
-            </ul>
-
-            <figure>
-                <img
-                    src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=900"
-                    alt="Fresh healthy vegetables">
-                <figcaption>
-                    Fresh vegetables provide important nutrients.
-                </figcaption>
-            </figure>
-        </article>
-
-        <!-- ASIDE NOTE -->
-        <aside>
-            <h2>💡 Health Tip of the Day</h2>
-
-            <p>
-                Drink enough water throughout the day,
-                eat a variety of foods and enjoy regular
-                physical activity.
-            </p>
-        </aside>
-
-        <!-- ARTICLE 3 -->
-        <article id="tips">
-            <h2>🌟 Healthy Eating Tips</h2>
-
-            <ol>
-                <li>Eat a variety of fruits and vegetables.</li>
-                <li>Choose whole grains regularly.</li>
-                <li>Drink water throughout the day.</li>
-                <li>Limit foods high in excess salt and sugar.</li>
-                <li>Never skip balanced meals.</li>
-            </ol>
-
-            <p>
-                Learn more at
-                <a href="https://www.who.int/health-topics/healthy-diet"
-                   target="_blank">
-                    World Health Organization - Healthy Diet
-                </a>
-            </p>
-        </article>
-
-        <!-- IFRAME VIDEO -->
-        <section id="video">
-            <h2>🎥 Learn About Healthy Eating</h2>
-
-            <p>
-                Watch this educational video about
-                healthy food and nutrition.
-            </p>
-
-            <iframe
-                src="https://www.youtube.com/embed/7sX3g6QpJzQ"
-                title="Healthy eating educational video"
-                allowfullscreen>
-            </iframe>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p><strong>Food & Nutrition Blog</strong></p>
-        <p>Created by Me | 2026</p>
-        <p>Eat Well, Stay Healthy!</p>
-    </footer>
+    </div>
 
 </body>
 </html>
