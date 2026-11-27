@@ -1,91 +1,81 @@
 
-
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Dream School Timetable</title>
+    <title>My Media Adventure</title>
 
     <style>
         body {
             background-color: #eaf2f8;
             font-family: Arial, sans-serif;
-            margin: 25px;
+            margin: 0;
+            padding: 20px;
         }
 
         .container {
-            background-color: white;
-            max-width: 950px;
+            max-width: 900px;
             margin: auto;
+            background-color: white;
             padding: 25px;
             border-radius: 15px;
+            box-shadow: 0 0 12px #aaa;
         }
 
         h1 {
+            background-color: #154360;
+            color: white;
             text-align: center;
-            color: #154360;
-            background-color: #aed6f1;
-            padding: 20px;
+            padding: 25px;
             border-radius: 10px;
         }
 
         h2 {
-            color: #2874a6;
+            color: #21618c;
             border-bottom: 2px solid #aed6f1;
-            padding-bottom: 5px;
+            padding-bottom: 8px;
         }
 
         p {
+            color: #444;
             line-height: 1.6;
-            color: #333;
         }
 
-        li {
-            margin: 10px;
-        }
-
-        a {
-            color: #2874a6;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        table {
+        img {
             width: 100%;
-            border-collapse: collapse;
-            margin-top: 15px;
+            max-width: 650px;
+            border-radius: 12px;
+            display: block;
+            margin: 15px auto;
         }
 
-        th, td {
-            border: 1px solid #999;
-            padding: 12px;
-            text-align: center;
+        video, iframe {
+            width: 100%;
+            max-width: 650px;
+            height: 350px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
         }
 
-        th {
-            background-color: #3498db;
-            color: white;
+        audio {
+            width: 100%;
+            margin: 15px 0;
         }
 
-        tr:nth-child(even) {
-            background-color: #ebf5fb;
-        }
-
-        .highlight {
-            background-color: #d5f5e3;
-            padding: 15px;
-            border-radius: 8px;
+        .section {
+            background-color: #f4f9fd;
+            padding: 20px;
+            margin-top: 25px;
+            border-radius: 10px;
         }
 
         footer {
-            text-align: center;
             background-color: #154360;
             color: white;
+            text-align: center;
             padding: 15px;
             margin-top: 25px;
-            border-radius: 8px;
+            border-radius: 10px;
         }
     </style>
 </head>
@@ -94,158 +84,91 @@
 
 <div class="container">
 
-    <h1>🏫 My Dream School Timetable</h1>
+    <h1>🎬 My Media Adventure 🌍</h1>
 
     <p style="text-align:center;">
-        <b>Welcome to My Dream School!</b><br>
-        A place where learning is fun and dreams come true.
+        Welcome to my media world! Explore images,
+        listen to music, watch videos and discover
+        interesting things.
     </p>
 
-    <!-- Learning Links -->
-    <h2>📚 Useful Learning Links</h2>
+    <!-- IMAGE SECTION -->
+    <div class="section">
 
-    <ul>
-        <li><a href="https://www.wikipedia.org" target="_blank">Wikipedia</a></li>
-        <li><a href="https://www.khanacademy.org" target="_blank">Khan Academy</a></li>
-        <li><a href="https://diksha.gov.in" target="_blank">DIKSHA Learning</a></li>
-        <li><a href="https://www.ncert.nic.in" target="_blank">NCERT</a></li>
-    </ul>
+        <h2>🖼️ 1. My Favourite Image</h2>
 
-    <!-- Morning Routine -->
-    <h2>🌞 My Morning Routine</h2>
+        <p>
+            Here is a beautiful picture of nature.
+            Images make websites more attractive.
+        </p>
 
-    <ol>
-        <li>Wake up early at 6:00 AM.</li>
-        <li>Brush my teeth and get ready.</li>
-        <li>Eat a healthy breakfast.</li>
-        <li>Pack my school bag.</li>
-        <li>Reach school on time.</li>
-    </ol>
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900"
+             alt="Beautiful nature landscape">
 
-    <!-- Dream School Features -->
-    <h2>🏫 Features of My Dream School</h2>
-
-    <div class="highlight">
-        <ul>
-            <li>Modern science and computer laboratories.</li>
-            <li>A huge library with interesting books.</li>
-            <li>A large playground and sports facilities.</li>
-            <li>Smart classrooms with digital boards.</li>
-            <li>Friendly teachers and helpful students.</li>
-        </ul>
     </div>
 
-    <!-- Subject Descriptions -->
-    <h2>📖 My Favourite Subjects</h2>
+    <!-- AUDIO SECTION -->
+    <div class="section">
 
-    <p><b>Mathematics:</b> Helps us improve logical thinking and solve problems.</p>
+        <h2>🎵 2. Listen to Audio</h2>
 
-    <p><b>Science:</b> Teaches us about nature, technology and the universe.</p>
+        <p>
+            Listen to an audio track using the HTML audio player.
+        </p>
 
-    <p><b>English:</b> Improves our reading, writing and communication skills.</p>
+        <audio controls>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                    type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
 
-    <p><b>Computer:</b> Helps us learn coding and new technologies.</p>
+    </div>
 
-    <p><b>Social Science:</b> Teaches us about history, geography and society.</p>
+    <!-- VIDEO SECTION -->
+    <div class="section">
 
-    <!-- Timetable -->
-    <h2>🕒 My School Timetable</h2>
+        <h2>🎥 3. Watch a Video</h2>
 
-    <table>
-        <tr>
-            <th>Time</th>
-            <th>Monday</th>
-            <th>Tuesday</th>
-            <th>Wednesday</th>
-            <th>Thursday</th>
-            <th>Friday</th>
-        </tr>
+        <p>
+            Watch a sample video using the HTML video element.
+        </p>
 
-        <tr>
-            <td>8:00 - 9:00</td>
-            <td>Maths</td>
-            <td>Science</td>
-            <td>English</td>
-            <td>Maths</td>
-            <td>Computer</td>
-        </tr>
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4"
+                    type="video/mp4">
+            Your browser does not support video.
+        </video>
 
-        <tr>
-            <td>9:00 - 10:00</td>
-            <td>English</td>
-            <td>Maths</td>
-            <td>Science</td>
-            <td>Hindi</td>
-            <td>Science</td>
-        </tr>
+    </div>
 
-        <tr>
-            <td>10:00 - 10:30</td>
-            <td colspan="5">☕ BREAK TIME</td>
-        </tr>
+    <!-- IFRAME SECTION -->
+    <div class="section">
 
-        <tr>
-            <td>10:30 - 11:30</td>
-            <td>Social Science</td>
-            <td>Computer</td>
-            <td>Maths</td>
-            <td>Science</td>
-            <td>English</td>
-        </tr>
+        <h2>🌐 4. Explore with an Iframe</h2>
 
-        <tr>
-            <td>11:30 - 12:30</td>
-            <td>Computer</td>
-            <td>Hindi</td>
-            <td>Social Science</td>
-            <td>English</td>
-            <td>Sports</td>
-        </tr>
-    </table>
+        <p>
+            An iframe allows us to display another webpage
+            inside our website.
+        </p>
 
-    <!-- Favourite Activities -->
-    <h2>⚽ My Favourite Activities</h2>
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=76.95%2C29.35%2C77.05%2C29.45&layer=mapnik"
+            title="Map of Panipat">
+        </iframe>
 
-    <table>
-        <tr>
-            <th>Activity</th>
-            <th>Time</th>
-            <th>Why I Like It</th>
-        </tr>
-
-        <tr>
-            <td>Playing Cricket</td>
-            <td>30 Minutes</td>
-            <td>It is exciting and fun.</td>
-        </tr>
-
-        <tr>
-            <td>Reading Books</td>
-            <td>20 Minutes</td>
-            <td>It increases my knowledge.</td>
-        </tr>
-
-        <tr>
-            <td>Coding</td>
-            <td>1 Hour</td>
-            <td>I enjoy creating websites and games.</td>
-        </tr>
-
-        <tr>
-            <td>Drawing</td>
-            <td>30 Minutes</td>
-            <td>It improves my creativity.</td>
-        </tr>
-    </table>
+    </div>
 
     <footer>
         <p style="color:white;">
-            © 2026 My Dream School | Designed by Me
+            © 2026 My Media Adventure
         </p>
-        <p style="color:white;">Learn • Explore • Achieve</p>
+        <p style="color:white;">
+            Created by Me | Learn • Explore • Enjoy
+        </p>
     </footer>
 
 </div>
 
 </body>
 </html>
+
