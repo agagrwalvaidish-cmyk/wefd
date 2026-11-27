@@ -1,104 +1,144 @@
 
 <!DOCTYPE html>
 <html>
-
 <head>
-    <title>My Cartoon Character Card</title>
+    <title>My Fitness Routine</title>
 
-    <!-- Internal CSS -->
     <style>
-
         body {
-            background-color: #dff6ff;
+            background-color: #f0f4f8;
             font-family: Arial, sans-serif;
-            text-align: center;
-            padding: 40px;
+            margin: 0;
+            padding: 20px;
         }
 
-        .card {
-            background-color: white;
-            width: 320px;
-            margin: auto;
+        header {
+            background-color: #174c3c;
+            color: white;
+            text-align: center;
             padding: 25px;
-            border-radius: 20px;
-            box-shadow: 0 5px 15px #999;
-            border: 3px solid #3498db;
+            margin-bottom: 25px;
+            border-radius: 10px;
         }
 
         h1 {
-            color: #2874a6;
-            font-size: 28px;
-            font-weight: bold;
+            margin: 0;
         }
 
-        h2 {
-            color: #e67e22;
+        .routine-card {
+            background-color: white;
+            width: 250px;
+            padding: 20px;
+            border: 3px solid #2e8b57;
+            margin: 15px;
+            border-radius: 12px;
+
+            /* Arrange cards side by side */
+            float: left;
         }
 
-        .description {
+        .routine-card h2 {
+            color: #174c3c;
+        }
+
+        .routine-card p {
             color: #444;
-            font-size: 16px;
-            font-weight: bold;
+            line-height: 1.5;
         }
 
-        .details {
-            background-color: #fff3cd;
-            padding: 12px;
-            border-radius: 10px;
-            color: #555;
-        }
-
-        .emoji {
-            font-size: 75px;
-        }
-
-        button {
-            background-color: #3498db;
+        .routine-card button {
+            background-color: #2e8b57;
             color: white;
             border: none;
-            padding: 12px 25px;
-            border-radius: 20px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
+            padding: 10px 15px;
+            border-radius: 5px;
         }
 
+        /* Start a new row */
+        .new-row {
+            clear: both;
+        }
+
+        footer {
+            background-color: #174c3c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+            clear: both;
+        }
     </style>
 </head>
 
 <body>
 
-    <div class="card">
+    <header>
+        <h1>My Fitness Routine</h1>
+        <p>Stay Active, Stay Healthy!</p>
+    </header>
 
-        <h1>My Cartoon Character</h1>
+    <h2>Daily Workout Plans</h2>
 
-        <div class="emoji">🐼</div>
-
-        <h2>Pandy the Panda</h2>
-
-        <p class="description">
-            Meet Pandy, the cutest panda in the forest!
-        </p>
-
-        <!-- Inline CSS -->
-        <p style="color: purple; font-weight: bold;">
-            Pandy loves eating bamboo and making new friends!
-        </p>
-
-        <div class="details">
-            <p><b>Age:</b> 5 Years</p>
-            <p><b>Favourite Food:</b> Bamboo</p>
-            <p><b>Superpower:</b> Making Everyone Happy</p>
-            <p><b>Hobby:</b> Playing and Sleeping</p>
-        </div>
-
-        <br>
-
-        <button onclick="alert('Pandy says Hello! 🐼')">
-            Say Hello!
-        </button>
-
+    <div class="routine-card">
+        <h2>🌅 Morning Routine</h2>
+        <p>Start your day with light activities.</p>
+        <ul>
+            <li>5 minutes warm-up</li>
+            <li>10 minutes walking</li>
+            <li>5 minutes stretching</li>
+        </ul>
+        <button>Morning Plan</button>
     </div>
+
+    <div class="routine-card">
+        <h2>🏃 Cardio Routine</h2>
+        <p>Enjoy some fun activities to improve fitness.</p>
+        <ul>
+            <li>Walking</li>
+            <li>Cycling</li>
+            <li>Dancing</li>
+        </ul>
+        <button>Cardio Plan</button>
+    </div>
+
+    <div class="routine-card">
+        <h2>🧘 Relaxation</h2>
+        <p>Take time to relax and refresh your mind.</p>
+        <ul>
+            <li>Deep breathing</li>
+            <li>Gentle yoga</li>
+            <li>Relaxation</li>
+        </ul>
+        <button>Relaxation Plan</button>
+    </div>
+
+    <div class="new-row"></div>
+
+    <div class="routine-card">
+        <h2>🌙 Evening Routine</h2>
+        <p>Finish your day with gentle movement.</p>
+        <ul>
+            <li>Easy walk</li>
+            <li>Light stretching</li>
+            <li>Cool down</li>
+        </ul>
+        <button>Evening Plan</button>
+    </div>
+
+    <div class="routine-card">
+        <h2>💧 Healthy Habits</h2>
+        <p>Remember to take care of yourself.</p>
+        <ul>
+            <li>Drink enough water</li>
+            <li>Eat balanced meals</li>
+            <li>Get enough sleep</li>
+        </ul>
+        <button>Healthy Habits</button>
+    </div>
+
+    <footer>
+        <p>Created by Me | My Fitness Routine Website</p>
+    </footer>
 
 </body>
 </html>
